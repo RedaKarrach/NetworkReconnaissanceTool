@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="ReconTool logo: a radar sweep over the network catching one hostile host">
+<defs>
+<radialGradient id="bg" cx="50%" cy="40%" r="75%"><stop offset="0" stop-color="#06302c"/><stop offset="1" stop-color="#020a09"/></radialGradient>
+<filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="soft" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="haze" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="24"/></filter>
+<clipPath id="tile"><rect x="6" y="6" width="500" height="500" rx="112"/></clipPath>
+<linearGradient id="sweep" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#19c2a0" stop-opacity="0"/><stop offset="1" stop-color="#2ff0c4" stop-opacity=".75"/></linearGradient>
+</defs>
+<rect x="6" y="6" width="500" height="500" rx="112" fill="url(#bg)" stroke="#0e3e38" stroke-width="2"/>
+<g clip-path="url(#tile)">
+
+<circle cx="256" cy="266" r="196" fill="#19c2a0" opacity=".08"/>
+<g fill="none" stroke="#19c2a0" stroke-opacity=".45" stroke-width="3">
+  <circle cx="256" cy="266" r="190"/><circle cx="256" cy="266" r="132"/><circle cx="256" cy="266" r="74"/>
+  <path d="M60,266 H452 M256,70 V462" stroke-opacity=".25"/>
+</g>
+<path d="M256,266 L351.0,101.5 A190,190 0 0 1 446.0,266.0 Z" fill="url(#sweep)"/>
+<path d="M256,266 L446,266" stroke="#7dffe0" stroke-width="5" stroke-linecap="round" filter="url(#soft)"/>
+<!-- hosts on the network -->
+<g stroke="#19c2a0" stroke-width="2.5" opacity=".6">
+  <path d="M256,266 L170,190 M256,266 L214,330 M256,266 L330,356" stroke-dasharray="4 8"/>
+</g>
+<g fill="#7dffe0" filter="url(#soft)">
+  <circle cx="170" cy="190" r="8"/><circle cx="214" cy="330" r="8"/><circle cx="330" cy="356" r="8"/><circle cx="130" cy="290" r="6" opacity=".6"/>
+</g>
+<!-- the intruder -->
+<g filter="url(#glow)">
+  <circle cx="360" cy="212" r="28" fill="none" stroke="#ff7a3d" stroke-width="5" opacity=".6"/>
+  <circle cx="360" cy="212" r="12" fill="#ff7a3d"/>
+</g>
+<circle cx="256" cy="266" r="9" fill="#7dffe0"/>
+
+</g>
+</svg>

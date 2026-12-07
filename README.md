@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/assets/logo-wordmark.png" width="860" alt="ReconTool: real-time network intrusion detection"></p>
+
 # ReconTool: real-time network intrusion detection platform
 
 A lab SOC platform that runs network reconnaissance, replays common layer-2/layer-3 attacks, and detects them in real time on the targeted endpoints. Alerts are mapped to MITRE ATT&CK, scored per host, and streamed live to a React dashboard.
